@@ -3,4 +3,4 @@
 /storage
 /public/assets/components
 /public/uploads
-.env
+config.bat
